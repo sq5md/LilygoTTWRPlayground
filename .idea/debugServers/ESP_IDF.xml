@@ -1,0 +1,6 @@
+<component name="DebugServers">
+  <esp-idf-debug-target name="ESP-IDF" uniqueID="f98bfbf1-8662-4ef5-b283-6d211b7901bf" selected="true">
+    <console enabled="false" />
+    <target warmup-ms="1000" />
+  </esp-idf-debug-target>
+</component>

@@ -11,3 +11,7 @@
 .clang_complete
 .gcc-flags.json
 
+managed_components
+sdkconfig.old
+dependencies.lock
+build

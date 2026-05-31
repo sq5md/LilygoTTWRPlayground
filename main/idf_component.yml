@@ -1,0 +1,5 @@
+dependencies:
+  lvgl/lvgl: "^8.3.11"
+  sq5md/esp_lcd_sh1106:
+    git: https://github.com/sq5md/esp_lcd_sh1106
+  esp_lvgl_port: "^1"
